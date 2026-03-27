@@ -1,0 +1,28 @@
+[
+  {
+    "Author": "yanefenra",
+    "Name": "Eclipse Horizon Club",
+    "InternalName": "EclipseHorizonClub",
+    "AssemblyVersion": "0.2.0.0",
+    "TestingAssemblyVersion": null,
+    "Description": "Club-Info, Events, DJ-Line-up, Staff-Karten und Backend-gestützter Owner/Staff-Bereich direkt in FFXIV.",
+    "Punchline": "Club-Info, Events und DJ-Line-up direkt in FFXIV.",
+    "RepoUrl": "https://github.com/yanefenra/EclipseHorizon",
+    "ApplicableVersion": "any",
+    "DalamudApiLevel": 14,
+    "IsHide": false,
+    "IsTestingExclusive": false,
+    "Tags": [
+      "club",
+      "events",
+      "ui",
+      "community",
+      "owner"
+    ],
+    "Changelog": "Erstveröffentlichung des Custom-Repositories.",
+    "DownloadLinkInstall": "https://github.com/yanefenra/EclipseHorizon/releases/download/v0.2.0/EclipseHorizonClub-latest.zip",
+    "DownloadLinkUpdate": "https://github.com/yanefenra/EclipseHorizon/releases/download/v0.2.0/EclipseHorizonClub-latest.zip",
+    "DownloadLinkTesting": "",
+    "LastUpdate": "1774521600"
+  }
+]
